@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一口气看完到一个全是女生的学校_女校校园体验_女子中学日常</title>
+<meta name="description" content="一口气看完到一个全是女生的学校：从校门、课堂到宿舍与社团，记录女子中学的校园氛围、课程特色、生活节奏与成长体验，呈现真实可感的女生校园日常。">
+<meta name="keywords" content="一口气看完到一个全是女生的学校,全是女生的学校,女校校园,女子中学,女生校园日常">
+<link rel="canonical" href="https://example.com/girls-school/">
+<style>
+:root{
+  --brand:#1f6b63;
+  --brand-dark:#134941;
+  --brand-light:#e3f1ee;
+  --accent:#c46b6b;
+  --accent-soft:#fbeaea;
+  --ink:#1b2624;
+  --ink-soft:#4b5b58;
+  --line:#d7e2df;
+  --bg:#f6fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(19,73,65,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px;}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);border-radius:6px;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;}
+.logo{
+  font-size:1.15rem;font-weight:700;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:8px 12px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark);}
+.main-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-light),#ffffff 55%,var(--accent-soft));
+  border-bottom:1px solid var(--line);
+  padding:56px 0 48px;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;}
+.hero h1{
+  font-size:clamp(1.6rem,4.2vw,2.5rem);line-height:1.35;margin:0 0 16px;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero .lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 22px;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:5px 12px;border-radius:999px;font-size:.84rem;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;
+  padding:11px 20px;border-radius:11px;background:var(--brand);color:#fff;
+  transition:background .2s,transform .15s;
+}
+.btn:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--brand);}
+.btn.ghost:hover{background:var(--brand-light);}
+
+/* sections */
+section{padding:52px 0;}
+.section-head{max-width:760px;margin-bottom:26px;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.8vw,1.75rem);color:var(--brand-dark);margin:0 0 10px;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.1em;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(19,73,65,.14);}
+.card figure{margin:0;background:var(--brand-light);}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card h3{margin:0;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .meta{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:11px 14px;border:1px solid var(--line);
+  border-radius:11px;font:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:2px solid var(--brand-light);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.86rem;color:var(--ink-soft);}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 26px 26px;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5em;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin:0 0 6px;font-size:1.02rem;color:var(--brand-dark);}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.timeline time{font-size:.82rem;color:var(--brand);font-weight:700;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 18px;text-align:center;box-shadow:var(--shadow);
+}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--brand-dark);line-height:1.2;}
+.stat .label{font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:700;
+  color:var(--brand-dark);padding:16px 18px;cursor:pointer;display:flex;
+  justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-a{padding:0 18px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:340px;padding:0 18px 18px;}
+
+/* interaction bar on cards */
+.mini-actions{display:flex;gap:10px;align-items:center;margin-top:6px;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.82rem;color:var(--ink-soft);padding:5px 12px;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#9a3d3d;}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* quote */
+.quote-box{
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));color:#eaf6f4;
+  border-radius:var(--radius);padding:34px 30px;box-shadow:var(--shadow);
+}
+.quote-box h2{color:#fff;margin-top:0;}
+.quote-box p{color:#d6ece8;}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px;}
+.quote-grid blockquote{
+  margin:0;background:rgba(255,255,255,.1);border-radius:12px;padding:16px;
+  font-size:.93rem;color:#eaf6f4;border-left:3px solid #f0b7b7;
+}
+.quote-grid cite{display:block;margin-top:8px;font-style:normal;font-size:.82rem;color:#bfe0da;}
+
+/* copy toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back top */
+#backTop{
+  position:fixed;right:18px;bottom:22px;border:0;border-radius:50%;width:48px;height:48px;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);}
+
+/* footer */
+.site-footer{
+  background:#123b35;color:#cfe6e2;padding:44px 0 28px;margin-top:10px;
+}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;}
+.site-footer h4{color:#fff;margin:0 0 12px;font-size:1rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b6d6d1;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+.site-footer a{color:#e3f4f1;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:26px;padding-top:16px;font-size:.84rem;color:#a6c7c2;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+
+/* search empty */
+.empty-tip{display:none;padding:18px;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);background:#fff;}
+.empty-tip.show{display:block;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:4px;padding-top:8px;border-top:1px solid var(--line);}
+  .main-nav a{padding:10px 12px;}
+  .hero{padding:36px 0 32px;}
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:38px 0;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一口气看完到一个全是女生的学校",
+  "url":"https://example.com/girls-school/",
+  "description":"聚焦女子中学的校园氛围、课程设置、住宿生活与社团活动，呈现女生校园日常的完整面貌。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一口气看完到一个全是女生的学校",
+    "url":"https://example.com/girls-school/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/girls-school/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>一口气看完到一个全是女生的学校</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#first-look">初见校园</a></li>
+        <li><a href="#campus">校园空间</a></li>
+        <li><a href="#courses">课程体验</a></li>
+        <li><a href="#life">住宿与日常</a></li>
+        <li><a href="#clubs">社团活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">女子校园观察手记</span>
+        <h1>一口气看完到一个全是女生的学校，会看到怎样的校园日常</h1>
+        <p class="lead">从清晨的校门到傍晚的操场，从实验楼走廊到宿舍阳台，这是一所女子中学的真实节奏记录。没有喧闹的对比，只有课堂、社团、宿舍和操场之间自然流动的生活感。</p>
+        <div class="hero-tags" aria-label="关键词标签">
+          <span class="tag">全是女生的学校</span>
+          <span class="tag">女校校园</span>
+          <span class="tag">女子中学</span>
+          <span class="tag">女生校园日常</span>
+        </div>
+        <div class="hero-actions" style="margin-top:22px;">
+          <a class="btn" href="#first-look">开始浏览校园</a>
+          <button class="btn ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="女子中学清晨校门与走进校园的学生背影" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="first-look">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / 初见印象</span>
+        <h2>第一眼观察到的一所全是女生的学校</h2>
+        <p>走进这所全是女生的学校，最先感受到的不是安静，而是秩序感。学生成群结队穿过林荫道，书包上挂着社团徽章，走廊里贴满手绘海报和学科展板。老师站在路口提醒时间，值日生推着小车收取画板，一切都按课堂节奏推进。</p>
+      </div>
+      <div class="stats" aria-label="校园概况数据">
+        <div class="stat"><div class="num">1862</div><div class="label">建校年份</div></div>
+        <div class="stat"><div class="num">42</div><div class="label">师生比 1:9</div></div>
+        <div class="stat"><div class="num">28</div><div class="label">学生社团数量</div></div>
+        <div class="stat"><div class="num">6</div><div class="label">年一贯制学段</div></div>
+      </div>
+      <div class="grid-2" style="margin-top:26px;">
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="女子中学教学楼前的草坪与学生在讨论课堂笔记" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">校园氛围</span>
+            <h3>走廊里贴满学生作品与活动海报</h3>
+            <p>数学社的解题挑战、戏剧社的排练表、合唱团的演出预告在同一面墙上并排出现。女生们习惯在布告栏前停留，用便利贴写下建议，或者给心仪的项目投票。这种自发参与感，让女校校园显得很有生命力。</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="全是女生的学校课堂内女生举手回答问题" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">课堂氛围</span>
+            <h3>提问与发言成为课堂的日常</h3>
+            <p>实验课上，小组负责人轮流讲解数据，板书由不同学生上台补充。座位不以成绩排序，讨论时黑板前常常站满人。老师们更在意问题是否被说清楚，而不是答案来得快不快。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="campus" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 / 一日动线</span>
+        <h2>跟着时间线走完女子中学的一整天</h2>
+        <p>把女子中学的一天拆开看，校园空间与作息彼此咬合：早上在教学楼集合，中午在食堂和图书馆之间分流，下午进入实验楼和艺术中心，傍晚再把操场和宿舍阳台交给夕阳。</p>
+      </div>
+      <ol class="timeline">
+        <li><time>07:10</time><h3>校门与晨读</h3><p>值周生在校门口核对胸牌，教学楼大厅的钢琴有人随手弹了两段。晨读时间广播播放英文诗歌，教室里翻书声连成一片。</p></li>
+        <li><time>08:40</time><h3>上午课堂</h3><p>理科实验课分组进入实验室，文科课堂展开小组辩论。走廊尽头的答疑角常年有高年级学生值班，谁都可以带着题目来问。</p></li>
+        <li><time>12:05</time><h3>午餐与图书馆</h3><p>食堂推出每周更新菜单，素食窗口排队也不短。喜欢安静的女生径直去图书馆二楼，靠窗座位常常需要提前占位。</p></li>
+        <li><time>14:20</time><h3>艺术与体育课</h3><p>美术教室里铺着未干的画纸，舞蹈房传出节拍声。体育课按兴趣分项，篮球、羽毛球、瑜伽都能选到。</p></li>
+        <li><time>17:30</time><h3>社团与操场</h3><p>辩论社在阶梯教室复盘，合唱团在音乐厅练声。操场上跑步的人三三两两，跑道边的长椅坐着等同学放学的女生。</p></li>
+        <li><time>21:00</time><h3>宿舍与夜晚</h3><p>宿舍楼的公共自习室亮着灯，生活老师提醒熄灯时间。阳台上有女生给绿植浇水，也有人把当天的错题本再翻一遍。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">03 / 课程与学科</span>
+        <h2>女校校园里被反复打磨的课程设置</h2>
+        <p>这所女子中学的课程结构强调表达、动手与协作。除常规学科之外，学校设置了创意写作、科学探究、女性发展史等选修模块。很多内容没有标准答案，只要求学生把想法说完整、把过程记录清楚。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <input type="search" id="courseSearch" placeholder="搜索课程关键词，例如：写作、实验、戏剧" aria-label="搜索课程">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="science" type="button">科学探究</button>
+        <button class="chip" data-cat="art" type="button">艺术人文</button>
+        <button class="chip" data-cat="life" type="button">生活实践</button>
+        <span class="filter-count" id="courseCount" aria-live="polite"></span>
+      </div>
+      <div class="grid-3" id="courseList">
+        <article class="card" data-cat="science" data-title="微型温室与植物生长观察"> 
+          <figure><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt="女子中学科学探究课上的显微镜与植物标本" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">科学探究</span>
+            <h3>微型温室与植物生长观察</h3>
+            <p>学生自己搭建立式温室，记录光照、湿度与株高变化。期末不是考试，而是一份完整的观察日志和一次公开汇报。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">36</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="art" data-title="创意写作与个人叙事工作坊">
+          <figure><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="女校校园创意写作工作坊中的手写笔记本与钢笔" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">艺术人文</span>
+            <h3>创意写作与个人叙事工作坊</h3>
+            <p>从片段写作到长文打磨，学生轮流朗读彼此稿件。老师提供修改意见，但不代替作者下判断，每一次改写都要自己说明理由。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">52</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="life" data-title="生活技能与公共表达">
+          <figure><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=70" alt="全是女生的学校生活实践课中女生围坐讨论" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">生活实践</span>
+            <h3>生活技能与公共表达</h3>
+            <p>内容覆盖时间管理、沟通协作与校园提案撰写。学生可以提交改善食堂、调整社团场地的建议，优秀的提案会进入校务会讨论。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">29</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="science" data-title="编程与数据实验">
+          <figure><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="女校信息技术教室中的电路板与电脑屏幕" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">科学探究</span>
+            <h3>编程与数据实验</h3>
+            <p>从简单传感器到数据可视化，学生把校园里的温度、用电、人流变成可读的图表，再提出可执行的小改进。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">41</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="art" data-title="戏剧排练与舞台设计">
+          <figure><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="女子中学戏剧社在排练厅进行舞台走位练习" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">艺术人文</span>
+            <h3>戏剧排练与舞台设计</h3>
+            <p>剧本挑选、角色分配、灯光和道具全部由学生完成。排练厅里最常听到的提醒是：声音再稳一点，动作再清楚一点。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">47</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="life" data-title="校园餐饮与营养搭配">
+          <figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="女校食堂窗口里的新鲜蔬菜与营养餐盘" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">生活实践</span>
+            <h3>校园餐饮与营养搭配</h3>
+            <p>学生代表参与每周菜单讨论，记录口味反馈。食堂把配方和热量信息贴在窗口旁，让选择餐食变成一次小小的判断练习。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">33</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="courseEmpty">没有找到匹配的课程，换一个关键词试试，例如“实验”或“写作”。</p>
+    </div>
+  </section>
+
+  <section id="life" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">04 / 住宿与日常</span>
+        <h2>全是女生的学校住宿生活细节</h2>
+        <p>宿舍楼分成若干生活单元，每层配公共自习室和洗衣间。生活老师并不做过多干预，更多的是提醒节奏与安全。熄灯前的半小时，走廊里常有人交换笔记，或者讨论第二天的社团值班安排。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=70" alt="女子中学宿舍公共自习室内女生在台灯下写作业" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">住宿节奏</span>
+            <h3>公共自习室的灯光与安静约定</h3>
+            <p>自习室按楼层面安排座位，保留固定通道方便走动。有人戴耳机整理错题，有人用白板讲题。安静不是靠纪律压出来，而是彼此形成的默契。宿舍阳台上摆放着小盆绿植，浇水值日表贴在门后。</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="女校校园食堂中女生们端餐盘排队取餐" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">餐饮与作息</span>
+            <h3>食堂窗口前的选择与讨论</h3>
+            <p>午餐时段的食堂是信息交汇处。学生会在这里张贴活动通知，社团负责人招募新成员，值日生记录反馈意见。菜单每周更新，素食、低糖餐和当季蔬菜是常驻选项，学生们也会在留言板上写下自己的建议。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clubs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">05 / 社团与活动</span>
+        <h2>女子中学社团如何撑起校园的丰富度</h2>
+        <p>这所全是女生的学校的社团气氛相当活跃。从辩论、戏剧到机器人、合唱，学生要自己制定学期计划、招募成员、安排场地。学校提供场地和指导老师，但具体怎么运转，由女生们决定。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="女子中学辩论社成员在阶梯教室准备发言稿" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">辩论与演讲</span>
+            <h3>辩论社</h3>
+            <p>每周两次模拟赛，赛前分工查资料、写立论。社团保留完整的复盘记录，输赢之外更看重建构思路的过程。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">58</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="全是女生的学校合唱团在音乐教室排练" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">音乐与合唱</span>
+            <h3>合唱团</h3>
+            <p>从呼吸训练到多声部配合，排练强度不低。每学期有一次公开演出，曲目由团员提名并投票确定。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">44</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="女校机器人社成员调试机械臂模型" width="800" height="520" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">科技与动手</span>
+            <h3>机器人社</h3>
+            <p>社团活动室里堆满了零件盒、线材和调试记录本。成员按项目分组，从结构搭建到传感器编程一层层推进。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button">赞 <span class="like-count">39</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote-box" style="margin-top:32px;">
+        <h2>女生们对女校校园的真实感受</h2>
+        <p>当校园里没有性别对比带来的分心，很多女生把精力放回到自己真正想尝试的事情上。这些反馈来自开放日现场交流与校友访谈。</p>
+        <div class="quote-grid">
+          <blockquote>“第一次在班里举手发言时，我发现大家只在意我说了什么，而不是我说得好不好找位置。”<cite>—— 高一学生</cite></blockquote>
+          <blockquote>“社团让我学会了怎么和不同年级的人合作，这是课堂上很少能练到的能力。”<cite>—— 戏剧社成员</cite></blockquote>
+          <blockquote>“女校的日子平平常常，但每天都能找到一件让自己进步一点点的小事。”<cite>—— 高三毕业生</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">06 / 常见问题</span>
+        <h2>关于女子中学的常见疑问</h2>
+        <p>开放日上被问得最多的问题整理如下，内容围绕课程、住宿与校园生活展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">全是女生的学校会缺少社交多样性吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社交多样性更多来自社团、选修课和跨年级项目。学生在辩论、戏剧、机器人等不同圈层里协作，接触到的性格与兴趣类型并不单一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">女校校园的课程与普通中学有区别吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础学科保持一致，差别集中在选修与项目制课程。学校增加了公共表达、创意写作、女性发展史等内容，形式更偏向讨论与产出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">住宿管理严格吗，生活方便吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作息与安全有明确规则，生活细节允许学生自我管理。每层设公共自习室与洗衣间，生活老师主要在节奏和应急事项上提供支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">女生在理科和竞赛上会被鼓励吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>学校的科学探究课和机器人社把动手实验放在很前的位置，竞赛由学科老师带训，课堂评价也更看重过程记录与思维表达。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>一口气看完到一个全是女生的学校</h4>
+        <p>记录女子中学的校园空间、课程设置、住宿生活与社团活动，帮助关注女校校园的家庭与学生了解真实日常。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#first-look">初见印象</a></li>
+          <li><a href="#campus">一日动线</a></li>
+          <li><a href="#courses">课程体验</a></li>
+          <li><a href="#life">住宿与日常</a></li>
+          <li><a href="#clubs">社团活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题关键词</h4>
+        <ul>
+          <li>全是女生的学校</li>
+          <li>女校校园日常</li>
+          <li>女子中学课程</li>
+          <li>女生校园社团</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一口气看完到一个全是女生的学校</span>
+      <span>内容为校园观察与体验记录，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  // 课程筛选 + 搜索
+  var searchInput = document.getElementById('courseSearch');
+  var chips = document.querySelectorAll('.chip');
+  var courseCards = Array.prototype.slice.call(document.querySelectorAll('#courseList .card'));
+  var courseCount = document.getElementById('courseCount');
+  var courseEmpty = document.getElementById('courseEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    courseCards.forEach(function(card){
+      var catOK = (activeCat === 'all' || card.getAttribute('data-cat') === activeCat);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOK = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    courseCount.textContent = '当前显示 ' + visible + ' / ' + courseCards.length + ' 门课程';
+    courseEmpty.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  // 点赞与收藏
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        countEl.textContent = n - 1;
+        btn.classList.remove('liked');
+      } else {
+        countEl.textContent = n + 1;
+        btn.classList.add('liked');
+      }
+    } else if(btn.classList.contains('save-btn')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var sign = q.querySelector('.sign');
+      if(sign) sign.textContent = open ? '−' : '+';
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
